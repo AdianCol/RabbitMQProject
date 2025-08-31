@@ -1,0 +1,16 @@
+2025-08-26 21:55:44.8181 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 21:55:44.8679 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 21:55:44.9333 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 21:55:44.9333 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 21:55:44.9333 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 21:55:44.9333 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 21:55:44.9707 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=63, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 21:55:44.9841 Info Configuration initialized.
+2025-08-26 21:58:08.7331 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 21:58:08.7487 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 21:58:08.7909 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 21:58:08.7926 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 21:58:08.7926 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 21:58:08.7926 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 21:58:08.8158 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=63, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 21:58:08.8292 Info Configuration initialized.

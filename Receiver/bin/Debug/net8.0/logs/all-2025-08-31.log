@@ -1,0 +1,90 @@
+2025-08-31 15:01:06.2693|INFO|Receiver.Application|Приложение Receiver запущено
+2025-08-31 15:01:06.5859|INFO|Receiver.Services.RabbitMQService|Подключение к RabbitMQ установлено: localhost:5672
+2025-08-31 15:01:06.5859|INFO|Receiver.Application|Подключение к RabbitMQ установлено
+2025-08-31 15:01:27.2868|INFO|Receiver.Services.RabbitMQService|Потребитель зарегистрирован с тегом: amq.ctag-fXJiCsLgyhsxYw2ngFBJ6Q
+2025-08-31 15:01:27.2868|INFO|Receiver.Services.RabbitMQService|Прослушивание очереди file_queue запущено
+2025-08-31 15:01:27.2957|INFO|Receiver.Application|Прослушивание очереди запущено успешно
+2025-08-31 15:01:27.2957|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 1
+2025-08-31 15:01:27.4494|INFO|Receiver.Application|Обрабатываю сообщение: 51dfe8b0-6546-4695-ac3e-6b4a06a062c2 - test.txt
+2025-08-31 15:01:27.4494|INFO|Receiver.Services.FileService|Создана директория: received_files\2025-08-31
+2025-08-31 15:01:27.4494|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test.txt
+2025-08-31 15:01:27.4494|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.4696|INFO|Receiver.Services.RabbitMQService|Сообщение 1 успешно обработано
+2025-08-31 15:01:27.4696|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 2
+2025-08-31 15:01:27.4696|INFO|Receiver.Application|Обрабатываю сообщение: a22baa8a-bf4b-4a00-9f27-8866ed0e34c3 - test.txt
+2025-08-31 15:01:27.4696|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_1.txt
+2025-08-31 15:01:27.4818|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.4818|INFO|Receiver.Services.RabbitMQService|Сообщение 2 успешно обработано
+2025-08-31 15:01:27.4950|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 3
+2025-08-31 15:01:27.4950|INFO|Receiver.Application|Обрабатываю сообщение: 0fcdbad7-442c-4abb-bc91-0020ee10faef - test.txt
+2025-08-31 15:01:27.4950|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_2.txt
+2025-08-31 15:01:27.4950|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.4950|INFO|Receiver.Services.RabbitMQService|Сообщение 3 успешно обработано
+2025-08-31 15:01:27.4950|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 4
+2025-08-31 15:01:27.4950|INFO|Receiver.Application|Обрабатываю сообщение: 6c48d47a-1ce8-4a29-b4d9-f4202d020e62 - test.txt
+2025-08-31 15:01:27.5127|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_3.txt
+2025-08-31 15:01:27.5127|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5127|INFO|Receiver.Services.RabbitMQService|Сообщение 4 успешно обработано
+2025-08-31 15:01:27.5127|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 5
+2025-08-31 15:01:27.5127|INFO|Receiver.Application|Обрабатываю сообщение: e3396cb0-3638-4cba-8df5-7752d81090d7 - test.txt
+2025-08-31 15:01:27.5127|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_4.txt
+2025-08-31 15:01:27.5127|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5127|INFO|Receiver.Services.RabbitMQService|Сообщение 5 успешно обработано
+2025-08-31 15:01:27.5290|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 6
+2025-08-31 15:01:27.5290|INFO|Receiver.Application|Обрабатываю сообщение: ed2a406b-cae0-4ace-b33a-c10b3e5a87d9 - test.txt
+2025-08-31 15:01:27.5290|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_5.txt
+2025-08-31 15:01:27.5290|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5290|INFO|Receiver.Services.RabbitMQService|Сообщение 6 успешно обработано
+2025-08-31 15:01:27.5290|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 7
+2025-08-31 15:01:27.5290|INFO|Receiver.Application|Обрабатываю сообщение: 92f00a47-750b-498a-868a-40082490f0a5 - test.txt
+2025-08-31 15:01:27.5445|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_6.txt
+2025-08-31 15:01:27.5445|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5445|INFO|Receiver.Services.RabbitMQService|Сообщение 7 успешно обработано
+2025-08-31 15:01:27.5445|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 8
+2025-08-31 15:01:27.5445|INFO|Receiver.Application|Обрабатываю сообщение: 1b022985-c60b-46c9-8b18-229fecba93cf - test.txt
+2025-08-31 15:01:27.5445|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_7.txt
+2025-08-31 15:01:27.5445|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5445|INFO|Receiver.Services.RabbitMQService|Сообщение 8 успешно обработано
+2025-08-31 15:01:27.5581|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 9
+2025-08-31 15:01:27.5581|INFO|Receiver.Application|Обрабатываю сообщение: 20610684-3a50-4f1f-b175-8ead421b9519 - test.txt
+2025-08-31 15:01:27.5581|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_8.txt
+2025-08-31 15:01:27.5581|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5581|INFO|Receiver.Services.RabbitMQService|Сообщение 9 успешно обработано
+2025-08-31 15:01:27.5751|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 10
+2025-08-31 15:01:27.5751|INFO|Receiver.Application|Обрабатываю сообщение: 7fdeb0fd-892a-4a3f-9650-453bf55ecf73 - test.txt
+2025-08-31 15:01:27.5751|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_9.txt
+2025-08-31 15:01:27.5751|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5751|INFO|Receiver.Services.RabbitMQService|Сообщение 10 успешно обработано
+2025-08-31 15:01:27.5751|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 11
+2025-08-31 15:01:27.5751|INFO|Receiver.Application|Обрабатываю сообщение: c1e3c008-f88b-416c-ab73-93f425ca3eaa - test.txt
+2025-08-31 15:01:27.5932|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_10.txt
+2025-08-31 15:01:27.5932|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.5932|INFO|Receiver.Services.RabbitMQService|Сообщение 11 успешно обработано
+2025-08-31 15:01:27.5932|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 12
+2025-08-31 15:01:27.5932|INFO|Receiver.Application|Обрабатываю сообщение: dc682508-9a46-40e0-8a32-681d0916b4d2 - test.txt
+2025-08-31 15:01:27.5932|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_11.txt
+2025-08-31 15:01:27.6048|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.6048|INFO|Receiver.Services.RabbitMQService|Сообщение 12 успешно обработано
+2025-08-31 15:01:27.6048|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 13
+2025-08-31 15:01:27.6048|INFO|Receiver.Application|Обрабатываю сообщение: feebaa9a-ec27-4f1c-907e-33324f00937d - test.txt
+2025-08-31 15:01:27.6048|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_12.txt
+2025-08-31 15:01:27.6048|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.RabbitMQService|Сообщение 13 успешно обработано
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 14
+2025-08-31 15:01:27.6203|INFO|Receiver.Application|Обрабатываю сообщение: 480f6552-da94-4608-b746-c61015d35de7 - test.txt
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_13.txt
+2025-08-31 15:01:27.6203|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.RabbitMQService|Сообщение 14 успешно обработано
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 15
+2025-08-31 15:01:27.6203|INFO|Receiver.Application|Обрабатываю сообщение: 967d8646-edec-420a-b3ba-b720721f191a - test.txt
+2025-08-31 15:01:27.6203|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_14.txt
+2025-08-31 15:01:27.6203|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:01:27.6384|INFO|Receiver.Services.RabbitMQService|Сообщение 15 успешно обработано
+2025-08-31 15:02:48.4919|INFO|Receiver.Services.RabbitMQService|Получено сообщение: 16
+2025-08-31 15:02:48.4919|INFO|Receiver.Application|Обрабатываю сообщение: 65b1563d-c595-46c1-a146-e2ee1028095a - test.txt
+2025-08-31 15:02:48.4999|INFO|Receiver.Services.FileService|Файл test.txt успешно сохранен в received_files\2025-08-31\test_15.txt
+2025-08-31 15:02:48.4999|INFO|Receiver.Application|Файл test.txt успешно сохранен
+2025-08-31 15:02:48.4999|INFO|Receiver.Services.RabbitMQService|Сообщение 16 успешно обработано
+2025-08-31 15:03:04.9369|INFO|Receiver.Services.RabbitMQService|Прослушивание очереди остановлено
+2025-08-31 15:03:04.9369|INFO|Receiver.Application|Прослушивание очереди остановлено
+2025-08-31 15:03:06.4292|INFO|Receiver.Application|Приложение Receiver завершено

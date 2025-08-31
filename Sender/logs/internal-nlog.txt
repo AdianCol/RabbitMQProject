@@ -1,0 +1,134 @@
+2025-08-26 21:58:32.2486 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 21:58:32.2658 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 21:58:32.3115 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 21:58:32.3131 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 21:58:32.3131 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 21:58:32.3210 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 21:58:32.3755 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=63, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 21:58:32.4002 Info Configuration initialized.
+2025-08-26 22:00:18.2044 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:00:18.2187 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:00:18.2594 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:00:18.2594 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:00:18.2594 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:00:18.2594 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:00:18.2794 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=59, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 22:00:18.2932 Info Configuration initialized.
+2025-08-26 22:03:06.5229 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:03:06.5347 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:03:06.5656 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:03:06.5656 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:03:06.5656 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:03:06.5741 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:03:06.5741 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=59, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 22:03:06.5975 Info Configuration initialized.
+2025-08-26 22:03:57.3194 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:03:57.3321 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:03:57.3682 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:03:57.3682 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:03:57.3682 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:03:57.3682 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:03:57.3899 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=59, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Release\net8.0\win-x64\publish\nlog.config
+2025-08-26 22:03:57.4050 Info Configuration initialized.
+2025-08-26 22:07:29.1086 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:07:29.2636 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:07:29.3103 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:07:29.3103 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:07:29.3103 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:07:29.3103 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:07:29.3312 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=59, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:07:29.3482 Info Configuration initialized.
+2025-08-26 22:29:38.9226 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:29:38.9387 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:29:38.9879 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:29:38.9879 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:29:38.9879 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:29:38.9971 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:29:38.9971 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=59, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:29:39.0238 Info Configuration initialized.
+2025-08-26 22:35:20.3585 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:35:20.3730 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:35:20.4133 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:35:20.4133 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:35:20.4133 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:35:20.4206 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:35:20.4206 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=39, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:35:20.4476 Info Configuration initialized.
+2025-08-26 22:43:00.8472 Info Loading assembly name: NLog.Extensions.Logging
+2025-08-26 22:43:00.8622 Info NLog.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.8.469. Product version: 5.3.8+ca37e42e725d38c416579e37dbc0826a8179e296. GlobalAssemblyCache: False
+2025-08-26 22:43:00.8969 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2025-08-26 22:43:00.8969 Info Registered target NLog.Targets.FileTarget(Name=errorfile)
+2025-08-26 22:43:00.8969 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:43:00.9050 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:43:00.9191 Info Validating config: TargetNames=allfile, console, errorfile, ConfigItems=33, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\nlog.config
+2025-08-26 22:43:00.9376 Info Configuration initialized.
+2025-08-26 22:45:32.6555 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-26 22:45:32.6671 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:45:32.6671 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:45:32.6882 Info Validating config: TargetNames=logfile, console, ConfigItems=21, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\nlog.config
+2025-08-26 22:45:32.7045 Info Configuration initialized.
+2025-08-26 22:51:53.1938 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-26 22:51:53.2031 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:51:53.2031 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:51:53.2266 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:51:53.2416 Info Configuration initialized.
+2025-08-26 22:53:43.4256 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-26 22:53:43.4256 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:53:43.4438 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:53:43.4563 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:53:43.4690 Info Configuration initialized.
+2025-08-26 22:54:02.5342 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-26 22:54:02.5452 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-26 22:54:02.5452 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-26 22:54:02.5693 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-26 22:54:02.5831 Info Configuration initialized.
+2025-08-31 14:29:43.8828 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:29:43.9142 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:29:43.9318 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:29:43.9668 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:29:43.9963 Info Configuration initialized.
+2025-08-31 14:30:23.8214 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:30:23.8475 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:30:23.8637 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:30:23.8875 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:30:23.9103 Info Configuration initialized.
+2025-08-31 14:31:30.0070 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:31:30.0387 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:31:30.0582 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:31:30.1028 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:31:30.1372 Info Configuration initialized.
+2025-08-31 14:31:57.9800 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:31:58.0006 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:31:58.0006 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:31:58.0323 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:31:58.0546 Info Configuration initialized.
+2025-08-31 14:33:39.2243 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:33:39.2589 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:33:39.2783 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:33:39.3204 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:33:39.3555 Info Configuration initialized.
+2025-08-31 14:34:59.6027 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:34:59.6401 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:34:59.6695 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:34:59.7086 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0-windows\nlog.config
+2025-08-31 14:34:59.7363 Info Configuration initialized.
+2025-08-31 14:41:25.2572 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:41:25.2942 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:41:25.3112 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:41:25.3412 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-31 14:41:25.3671 Info Configuration initialized.
+2025-08-31 14:43:14.8724 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 14:43:14.8936 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 14:43:14.9068 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 14:43:14.9264 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-31 14:43:14.9436 Info Configuration initialized.
+2025-08-31 15:02:07.8397 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 15:02:07.8542 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 15:02:07.8640 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 15:02:07.8811 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-31 15:02:07.8960 Info Configuration initialized.
+2025-08-31 18:27:08.3192 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-08-31 18:27:08.3310 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2025-08-31 18:27:08.3380 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.2.8.2366. Product version: 5.2.8+f586f1341c46fa38aaaff4c641e7f0fa7e813943. GlobalAssemblyCache: False
+2025-08-31 18:27:08.3496 Info Validating config: TargetNames=logfile, console, ConfigItems=23, FilePath=C:\Users\R-Pharm\Desktop\Work — копия\Sender\bin\Debug\net8.0\nlog.config
+2025-08-31 18:27:08.3496 Info Configuration initialized.

@@ -1,0 +1,57 @@
+2025-08-26 22:51:53.3821|INFO|Sender.Application|Приложение запущено
+2025-08-26 22:51:53.4769|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-26 22:51:53.4769|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-26 22:51:53.4836|INFO|Sender.Application|Начинаю обработку файла: test.txt
+2025-08-26 22:51:53.4836|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 435 байт
+2025-08-26 22:51:53.4836|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-26 22:51:53.5356|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: c1e3c008-f88b-416c-ab73-93f425ca3eaa
+2025-08-26 22:51:53.5356|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
+2025-08-26 22:51:53.5409|INFO|Sender.Application|Приложение завершено
+2025-08-26 22:53:43.6085|INFO|Sender.Application|Приложение запущено
+2025-08-26 22:53:43.7154|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-26 22:53:43.7161|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-26 22:53:43.7161|INFO|Sender.Application|Начинаю обработку файла: test.txt
+2025-08-26 22:53:43.7341|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 435 байт
+2025-08-26 22:53:43.7341|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-26 22:53:43.7794|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: dc682508-9a46-40e0-8a32-681d0916b4d2
+2025-08-26 22:53:43.7794|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
+2025-08-26 22:53:43.7794|INFO|Sender.Application|Приложение завершено
+2025-08-26 22:54:02.7208|INFO|Sender.Application|Приложение запущено
+2025-08-26 22:54:02.8190|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-26 22:54:02.8190|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-26 22:54:02.8190|INFO|Sender.Application|Начинаю обработку файла: test.txt
+2025-08-26 22:54:02.8373|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 435 байт
+2025-08-26 22:54:02.8389|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-26 22:54:02.8828|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: feebaa9a-ec27-4f1c-907e-33324f00937d
+2025-08-26 22:54:02.8828|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
+2025-08-26 22:54:02.8855|INFO|Sender.Application|Приложение завершено
+2025-08-31 14:41:25.9105|INFO|Sender.Application|Приложение запущено
+2025-08-31 14:41:26.3068|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-31 14:41:26.3068|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-31 14:42:26.4832|INFO|Sender.Application|Начинаю обработку файла: C:\Users\R-Pharm\Desktop\Work — копия\Sender\test.txt
+2025-08-31 14:42:26.5084|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 435 байт
+2025-08-31 14:42:26.5084|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-31 14:42:26.6063|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: 967d8646-edec-420a-b3ba-b720721f191a
+2025-08-31 14:42:26.6063|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
+2025-08-31 14:42:59.6138|INFO|Sender.Application|Приложение завершено
+2025-08-31 14:43:15.1469|INFO|Sender.Application|Приложение запущено
+2025-08-31 14:43:15.2968|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-31 14:43:15.2968|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-31 14:43:17.1995|INFO|Sender.Application|Приложение завершено
+2025-08-31 15:02:08.1060|INFO|Sender.Application|Приложение запущено
+2025-08-31 15:02:08.2227|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-31 15:02:08.2227|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-31 15:02:48.3761|INFO|Sender.Application|Начинаю обработку файла: C:\Users\R-Pharm\Desktop\Work — копия\Sender\test.txt
+2025-08-31 15:02:48.3992|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 98 байт
+2025-08-31 15:02:48.3992|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-31 15:02:48.4889|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: 65b1563d-c595-46c1-a146-e2ee1028095a
+2025-08-31 15:02:48.4889|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
+2025-08-31 15:02:56.7094|INFO|Sender.Application|Приложение завершено
+2025-08-31 18:27:08.6389|INFO|Sender.Application|Приложение запущено
+2025-08-31 18:27:08.8393|INFO|Sender.Services.RabbitMQService|Подключение к RabbitMQ установлено успешно
+2025-08-31 18:27:08.8393|INFO|Sender.Application|Подключение к RabbitMQ установлено
+2025-08-31 18:27:21.8446|INFO|Sender.Application|Начинаю обработку файла: test.txt
+2025-08-31 18:27:21.8638|INFO|Sender.Services.FileService|Создано сообщение для файла test.txt размером 98 байт
+2025-08-31 18:27:21.8638|INFO|Sender.Application|Сообщение создано для файла test.txt
+2025-08-31 18:27:21.9104|INFO|Sender.Services.RabbitMQService|Сообщение с файлом test.txt успешно отправлено в очередь. ID: d36b6d05-e5ad-468c-a54b-feaa2bad683c
+2025-08-31 18:27:21.9104|INFO|Sender.Application|Файл test.txt успешно отправлен в очередь RabbitMQ
